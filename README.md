@@ -1,9 +1,11 @@
 # Farmácia API - Sistema de Gerenciamento de Farmácia (SENAI)
 
-Aplicação backend desenvolvida em **Java 17** e **Spring Boot** para controle de medicamentos, estoque, clientes e vendas farmacêuticas (com validação de receita médica/CRM e validade).
+## Feito por Evelyn e Isabella
+
+Aplicação backend desenvolvida em **Java 25** e **Spring Boot** para controle de medicamentos, estoque, clientes e vendas farmacêuticas (com validação de receita médica/CRM e validade).
 
 ## Tecnologias Utilizadas
-- Java 17 & Spring Boot
+- Java 25 & Spring Boot
 - Spring Web MVC (API REST)
 - Spring Data JPA & Banco em memória H2
 - Spring Security + OAuth2 Resource Server (Autenticação JWT)
